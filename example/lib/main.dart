@@ -1,7 +1,7 @@
-import 'package:flutter/material.dart';
-
-import '/eg_object.dart';
 import 'package:df_async_loader/df_async_loader.dart';
+import 'package:material_ui/material_ui.dart';
+
+import 'eg_object.dart';
 
 void main() {
   runApp(const MyApp());
