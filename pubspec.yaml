@@ -1,7 +1,7 @@
 name: df_async_loader
 description: "This Flutter package provides a static method that waits for an asynchronous task to complete while displaying a loading dialog."
 
-version: 1.0.4
+version: 2.0.0
 
 homepage: https://dartforce.dev/
 repository: https://github.com/DartForce22/df_async_loader
@@ -12,11 +12,13 @@ platforms:
   ios:
 
 environment:
-  sdk: '>=3.2.2 <4.0.0'
+  sdk: ^3.13.0
+  flutter: '>=3.47.0'
 
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.13.0
 
 dev_dependencies:
   flutter_test:

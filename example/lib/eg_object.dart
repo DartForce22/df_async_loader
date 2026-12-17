@@ -1,9 +1,4 @@
-class EgObject {
-  final String value1;
-  final bool value2;
-
-  const EgObject({
-    required this.value1,
-    required this.value2,
-  });
-}
+class const EgObject({
+  required final String value1,
+  required final bool value2,
+});

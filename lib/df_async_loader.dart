@@ -1,5 +1,5 @@
 import 'package:df_async_loader/df_settings.dart';
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A utility class for showing a loading dialog while performing asynchronous tasks.
 
